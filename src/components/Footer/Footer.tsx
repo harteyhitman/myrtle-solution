@@ -21,6 +21,10 @@ const Footer = () => {
     { name: "About Us", href: "/navbar/aboutus" },
     { name: "Our Expertise", href: "/navbar/ourexpertise" },
     { name: "Our Solutions", href: "/navbar/oursolutions" },
+    { name: "Project Excellence", href: "/project-excellence" },
+    { name: "Guides", href: "/project-excellence/guides" },
+    { name: "Coaching", href: "/project-excellence/coaching" },
+    { name: "Consulting", href: "/project-excellence/consulting" },
     { name: "Projects", href: "/navbar/ourpartners" },
     { name: "Contact Us", href: "/navbar/contactus" }
   ];
@@ -63,7 +67,7 @@ T1B 0G3
               </p>
               <p>
                 <FaEnvelope />
-                <a href="mailto:info@myrtlesolutions.ca">support@myrtlesolutions.ca</a>
+                <a href="mailto:Support@myrtlesolutions.org">Support@myrtlesolutions.org</a>
               </p>
             </div>
           </div>

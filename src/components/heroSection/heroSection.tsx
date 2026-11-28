@@ -110,15 +110,13 @@ export default function HeroSection() {
                     <div className={styles.contentWrapper}>
                         {/* Headline */}
                         <h1 className={styles.headline}>
-                        Bridging{' '}
-                            <span className={styles.highlight}>the Gap through</span>{' '}
-                            Technology {' '}
-                            <span className={styles.highlight}>Transformation.</span>
+                        Deploying Technology.{' '}
+                            <span className={styles.highlight}>Delivering Transformation.</span>
                         </h1>
 
                         {/* Sub-headline */}
                         <p className={styles.subheadline}>
-                        Your Trusted  Partner in Technology Consultancy, Strategic Advisory, and Digital Skills Training.                        </p>
+                        Technology consulting, strategic advisory, and digital skills training — plus project management guides, coaching, master classes, and consulting that empower the leaders who deliver it.                        </p>
 
                         {/* CTA Buttons */}
                         <div className={styles.ctaContainer}>

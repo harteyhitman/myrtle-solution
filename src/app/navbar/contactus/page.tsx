@@ -2,14 +2,17 @@
 
 import Navbar from "@/src/components/Navbar/Navbar";
 import Image from "next/image";
-import { useState } from "react";
+import { Suspense, useState, useEffect } from "react";
+import { useSearchParams } from "next/navigation";
 import styles from "./ContactUs.module.scss";
 import ContactImg from "../../../../public/contact page.jpg";
 import Button from "@/src/components/Button/Button";
 import Footer from "@/src/components/Footer/Footer";
 import BackButton from "@/src/components/BackButton/BackButton";
 
-export default function Contact() {
+function ContactInner() {
+  const searchParams = useSearchParams();
+  const interest = searchParams.get('interest');
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -18,6 +21,15 @@ export default function Contact() {
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
+
+  useEffect(() => {
+    if (interest) {
+      setFormData(prev => ({
+        ...prev,
+        subject: prev.subject || `Enquiry: ${interest}`
+      }));
+    }
+  }, [interest]);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
@@ -38,7 +50,7 @@ export default function Contact() {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({ ...formData, interest: interest || undefined }),
       });
 
       // Check if response is JSON
@@ -130,7 +142,7 @@ T1H 7E9)
                   <div className={styles.contactItem}>
                     <span className={styles.icon}>✉️</span>
                     <span className={styles.contactText}>
-                      Email: <a href="mailto:info@innovatdtco.com" className={styles.emailLink}>Support@myrtlesolutions.org</a>
+                      Email: <a href="mailto:Support@myrtlesolutions.org" className={styles.emailLink}>Support@myrtlesolutions.org</a>
                     </span>
                   </div>
                   
@@ -236,5 +248,13 @@ T1H 7E9)
       </div>
       <Footer />
     </>
+  );
+}
+
+export default function Contact() {
+  return (
+    <Suspense fallback={null}>
+      <ContactInner />
+    </Suspense>
   );
 }

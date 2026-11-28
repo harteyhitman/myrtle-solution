@@ -8,6 +8,7 @@ import OurImpacts from '../components/OurImpacts/OurImpacts'
 import LetsTalk from '../components/LetsTalk/LetsTalk'
 import ProjectsCarousel from '../components/ProjectsCarousel/ProjectsCarousel'
 import ContactCTA from '../components/callToAction/CallToAction'
+import ProjectExcellenceSection from '../components/ProjectExcellenceSection/ProjectExcellenceSection'
 
 const HomePage = () => {
     return (
@@ -17,6 +18,7 @@ const HomePage = () => {
             <OurStory />
             <CoreStrengths />
             <SmartSolutions />
+            <ProjectExcellenceSection />
             <OurImpacts />
             <LetsTalk />
             <ProjectsCarousel />
