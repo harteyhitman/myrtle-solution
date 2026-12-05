@@ -8,20 +8,20 @@ import styles from './page.module.scss';
 import HomePage from '../homepage/homepage';
 import Footer from '../components/Footer/Footer';
 
+const PRELOAD_STORAGE_KEY = 'myrtle_preload_shown';
+
 export default function Home() {
-  const [isLoading, setIsLoading] = useState(true);
+  const [isLoading, setIsLoading] = useState(false);
 
   const handleLoadingComplete = () => {
     setIsLoading(false);
   };
 
   useEffect(() => {
-    // Fallback timer in case preloader doesn't complete
-    const timer = setTimeout(() => {
-      setIsLoading(false);
-    }, 5000); // Slightly longer than preloader duration
-
-    return () => clearTimeout(timer);
+    localStorage.removeItem(PRELOAD_STORAGE_KEY);
+    if (sessionStorage.getItem(PRELOAD_STORAGE_KEY)) return;
+    sessionStorage.setItem(PRELOAD_STORAGE_KEY, 'true');
+    setIsLoading(true);
   }, []);
 
   return (

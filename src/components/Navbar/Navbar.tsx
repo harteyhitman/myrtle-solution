@@ -28,7 +28,6 @@ export default function Navbar() {
     { href: '/', label: 'Home' },
     { href: '/navbar/aboutus', label: 'About Us' },
     { href: '/navbar/ourexpertise', label: 'Our Expertise' },
-    { href: '/navbar/oursolutions', label: 'Our Solutions' },
     { href: '/project-excellence', label: 'Project Excellence' },
     { href: '/navbar/ourpartners', label: 'Our Partners/Projects' },
   ];
