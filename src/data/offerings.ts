@@ -217,7 +217,6 @@ export const offerings: Offering[] = [
     valueProp:
       'Learning shouldn\u2019t stop after certification. Myrtle Solutions webinars keep you sharp, current, and connected — on your schedule.',
     format: 'Live virtual sessions + on-demand recordings',
-    priceNote: 'All prices in USD. Pricing is subject to change. Contact us for custom quotes and volume discounts.',
     pricing: [
       {
         name: 'Community',
@@ -227,18 +226,6 @@ export const offerings: Offering[] = [
           'Access to select live webinars',
           'Community Q&A participation',
           'Basic session replays',
-        ],
-      },
-      {
-        name: 'Premium',
-        price: '$29',
-        period: 'per month',
-        features: [
-          'Unlimited live webinar access',
-          'Full on-demand library',
-          'Downloadable resources',
-          'Priority Q&A slots',
-          'Monthly expert spotlights',
         ],
         highlighted: true,
       },
@@ -260,7 +247,6 @@ export const offerings: Offering[] = [
     valueProp:
       'The best insights come from peers who\u2019ve done the work. Myrtle Solutions curates the room so you get wisdom — not noise.',
     format: 'Live facilitated virtual sessions',
-    priceNote: 'All prices in USD. Pricing is subject to change. Contact us for custom quotes and volume discounts.',
     pricing: [
       {
         name: 'Attendee',
@@ -270,17 +256,6 @@ export const offerings: Offering[] = [
           'Join any community Huddle session',
           'Peer discussion access',
           'Session notes summary',
-        ],
-      },
-      {
-        name: 'Featured Host',
-        price: '$49',
-        period: 'per session',
-        features: [
-          'Host your own topic session',
-          'Promoted to the full community',
-          'Session recording provided',
-          'Myrtle Solutions facilitation support',
         ],
         highlighted: true,
       },
@@ -302,7 +277,6 @@ export const offerings: Offering[] = [
     valueProp:
       'You\u2019ve done incredible work. Project Hero makes sure the world knows it — and uses your story to elevate the entire profession.',
     format: 'Community spotlight, feature profile, virtual celebration',
-    priceNote: 'All prices in USD. Pricing is subject to change. Contact us for custom quotes and volume discounts.',
     pricing: [
       {
         name: 'Nomination',
@@ -337,11 +311,10 @@ export const offerings: Offering[] = [
     valueProp:
       'Your background is more valuable than you think. Myrtle Solutions helps you translate your experience into PM fluency — and land the role you\u2019ve been working toward.',
     format: '1:1 coaching sessions (virtual) + structured curriculum',
-    priceNote: 'All prices in USD. Pricing is subject to change. Contact us for custom quotes and volume discounts.',
     pricing: [
       {
         name: 'Starter',
-        price: '$297',
+        price: '',
         period: 'per month',
         features: [
           '2 x 1:1 coaching sessions/month',
@@ -352,7 +325,7 @@ export const offerings: Offering[] = [
       },
       {
         name: 'Professional',
-        price: '$697',
+        price: '',
         period: '3-month package',
         features: [
           '4 x 1:1 coaching sessions/month',
@@ -365,7 +338,7 @@ export const offerings: Offering[] = [
       },
       {
         name: 'VIP Intensive',
-        price: '$1,197',
+        price: '',
         period: '6-month package',
         features: [
           'Unlimited coaching sessions',
@@ -393,11 +366,10 @@ export const offerings: Offering[] = [
     valueProp:
       'Scrum Master is more than a title — it\u2019s a practice. Myrtle Solutions equips you with the mindset, skills, and confidence to lead teams with real agility.',
     format: '1:1 coaching or small cohort, virtual sessions',
-    priceNote: 'All prices in USD. Pricing is subject to change. Contact us for custom quotes and volume discounts.',
     pricing: [
       {
         name: 'Starter',
-        price: '$297',
+        price: '',
         period: 'per month',
         features: [
           '2 x 1:1 coaching sessions/month',
@@ -408,7 +380,7 @@ export const offerings: Offering[] = [
       },
       {
         name: 'Professional',
-        price: '$697',
+        price: '',
         period: '3-month package',
         features: [
           '4 x 1:1 sessions/month',
@@ -421,7 +393,7 @@ export const offerings: Offering[] = [
       },
       {
         name: 'VIP Intensive',
-        price: '$1,197',
+        price: '',
         period: '6-month package',
         features: [
           'Unlimited coaching sessions',
@@ -449,11 +421,10 @@ export const offerings: Offering[] = [
     valueProp:
       'Great documentation is a superpower. Myrtle Solutions teaches you to write content that clarifies, not confuses — using a proven framework built for practitioners.',
     format: 'Coaching sessions + hands-on assignments',
-    priceNote: 'All prices in USD. Pricing is subject to change. Contact us for custom quotes and volume discounts.',
     pricing: [
       {
         name: 'Starter',
-        price: '$247',
+        price: '',
         period: 'per month',
         features: [
           '2 x 1:1 coaching sessions/month',
@@ -464,7 +435,7 @@ export const offerings: Offering[] = [
       },
       {
         name: 'Professional',
-        price: '$597',
+        price: '',
         period: '3-month package',
         features: [
           '4 x 1:1 sessions/month',
@@ -477,7 +448,7 @@ export const offerings: Offering[] = [
       },
       {
         name: 'VIP Intensive',
-        price: '$997',
+        price: '',
         period: '6-month package',
         features: [
           'Unlimited coaching sessions',
@@ -563,11 +534,10 @@ export const offerings: Offering[] = [
     valueProp:
       'Doing great work isn\u2019t enough — you need to be seen. Myrtle Solutions shows you exactly how to position yourself so opportunities come to you.',
     format: 'Intensive master class session',
-    priceNote: 'All prices in USD. Pricing is subject to change. Contact us for custom quotes and volume discounts.',
     pricing: [
       {
         name: 'Single Session',
-        price: '$497',
+        price: '',
         period: 'one-time',
         features: [
           'Full-day intensive master class',
@@ -580,7 +550,7 @@ export const offerings: Offering[] = [
       },
       {
         name: 'Session + Coaching',
-        price: '$797',
+        price: '',
         period: 'one-time',
         features: [
           'Everything in Single Session',
@@ -608,11 +578,10 @@ export const offerings: Offering[] = [
     valueProp:
       'The gap between PM and Senior PM is more mindset than years. Myrtle Solutions gives you the map — and the confidence to cross it.',
     format: 'Intensive master class session',
-    priceNote: 'All prices in USD. Pricing is subject to change. Contact us for custom quotes and volume discounts.',
     pricing: [
       {
         name: 'Single Session',
-        price: '$597',
+        price: '',
         period: 'one-time',
         features: [
           'Full-day intensive master class',
@@ -624,7 +593,7 @@ export const offerings: Offering[] = [
       },
       {
         name: 'Session + Coaching',
-        price: '$897',
+        price: '',
         period: 'one-time',
         features: [
           'Everything in Single Session',
@@ -652,11 +621,10 @@ export const offerings: Offering[] = [
     valueProp:
       'Program management is a different game. Myrtle Solutions prepares you for the strategic altitude — so you can lead at scale.',
     format: 'Intensive master class session',
-    priceNote: 'All prices in USD. Pricing is subject to change. Contact us for custom quotes and volume discounts.',
     pricing: [
       {
         name: 'Single Session',
-        price: '$697',
+        price: '',
         period: 'one-time',
         features: [
           'Full-day intensive master class',
@@ -668,7 +636,7 @@ export const offerings: Offering[] = [
       },
       {
         name: 'Session + Coaching',
-        price: '$997',
+        price: '',
         period: 'one-time',
         features: [
           'Everything in Single Session',
@@ -696,11 +664,10 @@ export const offerings: Offering[] = [
     valueProp:
       'Running a PMO is an organizational leadership role — not just a PM role with more projects. Myrtle Solutions ensures you walk in ready.',
     format: 'Intensive master class session',
-    priceNote: 'All prices in USD. Pricing is subject to change. Contact us for custom quotes and volume discounts.',
     pricing: [
       {
         name: 'Single Session',
-        price: '$697',
+        price: '',
         period: 'one-time',
         features: [
           'Full-day intensive master class',
@@ -712,7 +679,7 @@ export const offerings: Offering[] = [
       },
       {
         name: 'Session + Coaching',
-        price: '$997',
+        price: '',
         period: 'one-time',
         features: [
           'Everything in Single Session',
@@ -947,23 +914,16 @@ export const getCategory = (slug: OfferingCategory) =>
   categories.find((c) => c.slug === slug);
 
 // Short price label shown on the product card (matches the catalogue badges)
-const cardPriceOverrides: Record<string, string> = {
-  'huddle-webinars': 'Free–$29/mo',
-  'huddle-topic-hosts': 'Free–$49',
-  'huddle-project-hero': 'Free',
-  'consulting-establishing-pmo': 'Custom',
-  'consulting-pm-as-service': 'From $150/hr',
-};
+const cardPriceOverrides: Record<string, string> = {};
 
 export const cardPrice = (o: Offering): string => {
+  if (o.pricing.every((t) => !t.price)) return '';
+  if (o.category === 'consulting') return 'Custom';
   const override = cardPriceOverrides[o.id];
   if (override) return override;
   const first = o.pricing[0];
   if (!first) return '';
   if (o.category === 'coaching') return `From ${first.price}/mo`;
-  if (o.category === 'consulting') {
-    return `From ${first.price}${first.period === 'per month' ? '/mo' : ''}`;
-  }
   return first.price;
 };
 

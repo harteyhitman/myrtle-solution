@@ -73,7 +73,7 @@ export default function ContactCTA() {
                 {/* Secondary Info */}
                 <div className={styles.secondaryInfo}>
                   <div className={styles.contactInfo}>
-                    <span>📞 +1 (555) 123-4567</span>
+                    <span>📞 +1 403 615 7876</span>
                     <span>✉️ hello@myrtlesolutions.com</span>
                   </div>
                 </div>

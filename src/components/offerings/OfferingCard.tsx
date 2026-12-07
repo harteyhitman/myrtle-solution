@@ -71,7 +71,7 @@ export default function OfferingCard({ offering, category }: OfferingCardProps) 
   const pricePillClass =
     price === 'Custom'
       ? styles.pillPriceNavy
-      : offering.id === 'huddle-project-hero'
+      : offering.category === 'huddle'
         ? styles.pillPriceEmerald
         : offering.category === 'guides' || offering.category === 'master-class'
           ? ''
@@ -84,7 +84,9 @@ export default function OfferingCard({ offering, category }: OfferingCardProps) 
           <span className={styles.pillCategory}>
             {category.slug === 'guides' ? 'Guide' : category.shortName}
           </span>
-          <span className={`${styles.pillPrice} ${pricePillClass}`}>{price}</span>
+          {price && (
+            <span className={`${styles.pillPrice} ${pricePillClass}`}>{price}</span>
+          )}
         </div>
         <h3 className={styles.cardTitle}>{offering.name}</h3>
         <p className={styles.cardDesc}>{offering.description}</p>
@@ -147,13 +149,15 @@ export default function OfferingCard({ offering, category }: OfferingCardProps) 
                     </span>
                   )}
                   <div className={styles.tierName}>{tier.name}</div>
-                  <div
-                    className={`${styles.tierPrice} ${
-                      tier.price.length > 10 ? styles.large : ''
-                    }`}
-                  >
-                    <span className={styles.amount}>{tier.price}</span>
-                  </div>
+                  {tier.price && (
+                    <div
+                      className={`${styles.tierPrice} ${
+                        tier.price.length > 10 ? styles.large : ''
+                      }`}
+                    >
+                      <span className={styles.amount}>{tier.price}</span>
+                    </div>
+                  )}
                   {tier.period && (
                     <div className={styles.tierPeriod}>{tier.period}</div>
                   )}

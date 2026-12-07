@@ -7,10 +7,6 @@ import { IoLogoInstagram } from "react-icons/io";
 import { CiFacebook, CiLinkedin } from "react-icons/ci";
 import Image from "next/image";
 import Logo from '../../../public/Screenshot_20251105-172751~2 (1).jpg'
-import Aradel from '../../../public/partners/logo+-+aradel.png';
-import PipeCoaters from '../../../public/partners/pipeCoaters.png';
-import Nigeriansummit from '../../../public/partners/nigerianEconicSummitgroup.jpg';
-import Verisult from '../../../public/partners/verisult.png';
 
 const Footer = () => {
   const scrollToTop = () => {
@@ -34,13 +30,6 @@ const Footer = () => {
     { name: "Team", href: "#" },
     { name: "Blog", href: "#" },
     { name: "News", href: "#" }
-  ];
-
-  const partnerLogos = [
-    { name: "Aradel", logo: Aradel },
-    { name: "PIPE COATERS", logo: PipeCoaters },
-    { name: "Nigerian Economic Summit Group", logo: Nigeriansummit },
-    { name: "Verisult", logo: Verisult }
   ];
 
   return (
@@ -96,26 +85,8 @@ T1B 0G3
             </div>
           </div>
 
-          {/* Partners & Social */}
+          {/* Social & Newsletter */}
           <div className={styles.socialSection}>
-            <div className={styles.partnersSection}>
-              <h3>Our Partners</h3>
-              <div className={styles.partnerLogos}>
-                {partnerLogos.map((partner, index) => (
-                  <div key={index} className={styles.partnerLogo}>
-                    <Image 
-                      src={partner.logo} 
-                      alt={partner.name}
-                      width={120}
-                      height={60}
-                      className={styles.partnerLogoImg}
-                      style={{ objectFit: 'contain' }}
-                    />
-                  </div>
-                ))}
-              </div>
-            </div>
-
             <div className={styles.socials}>
               <a href="https://www.linkedin.com/in/igechiworlu-pmp/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                 <CiLinkedin />
@@ -148,7 +119,7 @@ T1B 0G3
         <hr className={styles.divider} />
 
         <div className={styles.bottomRow}>
-          <p>Myrtle Solutions ©2025 Custom MVPs. All Rights Reserved</p>
+          <p>Myrtle Solutions ©2026 Custom MVPs. All Rights Reserved</p>
           <div className={styles.legalLinks}>
             <p >Privacy Policy</p>
             <p >Terms of Use</p>

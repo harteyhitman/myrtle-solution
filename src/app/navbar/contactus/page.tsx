@@ -133,9 +133,7 @@ function ContactInner() {
                   <div className={styles.contactItem}>
                     <span className={styles.icon}>📍</span>
                     <span className={styles.contactText}>
-                    Company Address: (241 Caribou way North
-Lethbridge,
-T1H 7E9)
+                      Address: 160 Stratton Road SE, Medicine Hat, T1B 0G3
                     </span>
                   </div>
                   
