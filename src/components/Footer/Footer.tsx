@@ -16,7 +16,7 @@ const Footer = () => {
     { name: "Home", href: "/" },
     { name: "About Us", href: "/navbar/aboutus" },
     { name: "Our Expertise", href: "/navbar/ourexpertise" },
-    { name: "Our Solutions", href: "/navbar/oursolutions" },
+    // { name: "Our Solutions", href: "/navbar/oursolutions" },
     { name: "Project Excellence", href: "/project-excellence" },
     { name: "Guides", href: "/project-excellence/guides" },
     { name: "Coaching", href: "/project-excellence/coaching" },

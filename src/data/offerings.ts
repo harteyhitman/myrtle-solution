@@ -407,7 +407,7 @@ export const offerings: Offering[] = [
   },
   {
     id: 'coaching-technical-writing',
-    name: 'Technical Writing with Frameworker',
+    name: 'Technical Writing',
     category: 'coaching',
     tagline: 'Write content that clarifies, not confuses',
     description:
